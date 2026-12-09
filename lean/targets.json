@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-192633-1C71-HanaokaKonnoRieszWalkSelfSimilarity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$, define\n\n$$\nT_0(n)=\\{0\\},\\qquad T_k(n)=\\left(\\frac{k-1}{n},\\frac{k}{n}\\right]\\quad(1\\le k\\le n).\n$$\n\nFor the Riesz walk specified below, prove that every positive integer $t$ and every integer $k$ with $0\\le k\\le t$ satisfy\n\n$$\n\\mathbb{P}\\!\\left(\\frac{X_{2t}}{2t}\\in T_k(t)\\right)=\\mathbb{P}\\!\\left(\\frac{X_{8t}}{8t}\\in T_k(t)\\right).\n$$",
+          "title": "Hanaoka and Konno’s Conjecture 4.2 on self-similarity of the Riesz walk",
+          "value": "The conjecture identifies an exact self-similarity of the position law. Quadrupling an even time preserves the probability of each block in the same partition of the normalized positions."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，定义\n\n$$\nT_0(n)=\\{0\\},\\qquad T_k(n)=\\left(\\frac{k-1}{n},\\frac{k}{n}\\right]\\quad(1\\le k\\le n).\n$$\n\n对下述 Riesz 游走，证明每个正整数 $t$ 和每个整数 $k$（$0\\le k\\le t$）均满足\n\n$$\n\\mathbb{P}\\!\\left(\\frac{X_{2t}}{2t}\\in T_k(t)\\right)=\\mathbb{P}\\!\\left(\\frac{X_{8t}}{8t}\\in T_k(t)\\right).\n$$",
+          "title": "Hanaoka–Konno 关于 Riesz 游走自相似性的猜想 4.2",
+          "value": "这条猜想刻画位置分布的精确自相似性。把偶数时刻扩大四倍后，归一化位置在同一分划的每一块中的概率都相等。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ryota Hanaoka",
+          "Norio Konno"
+        ],
+        "locator": "Section 4, Conjecture 4.2 and the equivalent block sums immediately below it, arXiv:2010.04518v3, PDF p. 12.",
+        "path": "README.md",
+        "prior_credit": "Hanaoka and Konno posed Conjecture 4.2 on the basis of numerical simulations. TrureTuring’s fixed declaration D5.S3.Quantum.Walks.RieszWalkSelfSimilarity.result proves the equality for every positive integer t and every block index from zero to t.",
+        "revision": "92098f9fd255fcd73144346b47ab756c74e3cf58",
+        "sha256": "83f55f1ed547cc2412f9d24e397c1e2a8b5d3228788c2f5683b7973b0c79aafe"
+      },
+      "state": "preparing",
+      "target_digest": "d86c3aa2ee14ea91d99e2b8df29b98a791b84116b302747b37aa945ced73ce7a"
+    }
+  }
 }
