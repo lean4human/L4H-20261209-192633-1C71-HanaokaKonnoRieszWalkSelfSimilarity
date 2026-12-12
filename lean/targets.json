@@ -31,9 +31,9 @@
         ],
         "locator": "Section 4, Conjecture 4.2 and the equivalent block sums immediately below it, arXiv:2010.04518v3, PDF p. 12.",
         "path": "README.md",
-        "prior_credit": "Hanaoka and Konno posed Conjecture 4.2 on the basis of numerical simulations. TrureTuring’s fixed declaration D5.S3.Quantum.Walks.RieszWalkSelfSimilarity.result proves the equality for every positive integer t and every block index from zero to t.",
-        "revision": "92098f9fd255fcd73144346b47ab756c74e3cf58",
-        "sha256": "83f55f1ed547cc2412f9d24e397c1e2a8b5d3228788c2f5683b7973b0c79aafe"
+        "prior_credit": "Ryota Hanaoka and Norio Konno proposed the equality as Conjecture Four point Two on the basis of numerical simulations. Trureturing proved it for every positive integer time parameter and for every block in the corresponding partition, including the singleton at the origin.",
+        "revision": "13a9f08525bbb6f1bd51063a765d2ab15a69d4f8",
+        "sha256": "41570617b7d72a4a925d703b5f15a8eed470b68049f103dc4dc202a31a817897"
       },
       "state": "preparing",
       "target_digest": "d86c3aa2ee14ea91d99e2b8df29b98a791b84116b302747b37aa945ced73ce7a"
