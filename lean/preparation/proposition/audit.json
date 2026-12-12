@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The singleton contains zero. The interval at index one excludes zero, and the last block includes the endpoint one.",
+      "clause": "partition",
+      "conclusion": "The partition used at the two times is identical. For positive indices its consecutive endpoints are the index minus one and the index, both divided by the denominator.",
+      "definitions": "The zero index is a singleton. The other indices have rational endpoints and use the left-open, right-closed interval constructor.",
+      "dependencies": "The rational interval constructor preserves membership of the exact rational normalized lattice positions in the real intervals of the paper.",
+      "hypotheses": "The quantified statement supplies positivity of the denominator and bounds the natural block index by the same denominator.",
+      "nonvacuity": "At partition denominator one the blocks are the origin singleton and the interval from just above zero through one.",
+      "quantifiers": "The paper defines this family for each positive partition denominator. The target uses it at every positive time parameter and every index up to that parameter.",
+      "scope_and_credit": "This is the partition in Hanaoka and Konno’s Conjecture Four point Two on PDF page twelve.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first Laurent factor uses exponent four. The constant moment is one, and the Schur recurrence starts from the series indexed by zero.",
+      "clause": "riesz-measure-and-schur-parameters",
+      "conclusion": "The initial Schur series and each later step shift coefficients by one after taking the paper’s quotient. Constant coefficients give the Verblunsky parameters.",
+      "definitions": "The Laurent factors expand the cosine using opposite powers with coefficients one half. The Carathéodory series has constant term one and doubles each positive moment.",
+      "dependencies": "Every omitted leading power dominates the sum of all smaller powers. Its remaining absolute size exceeds the requested frequency, so it cannot affect this coefficient. The coefficient tail implements the division by the formal variable in the two Schur formulas.",
+      "hypotheses": "The measure is the specific base-four Riesz measure from Section Two. Its symmetric moments make the Schur parameters real.",
+      "nonvacuity": "The cutoff already includes the factor at exponent four, and the fourth moment is one half. The encoded measure has nonzero higher moments.",
+      "quantifiers": "Each moment is indexed by an integer. The Carathéodory coefficients and Schur iteration are indexed by natural numbers.",
+      "scope_and_credit": "Sections Two point One and Two point Two define this construction. The base-four measure fixes the walk throughout the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The origin uses the special diagonal block and has no incoming term from a negative site. Its following-site term remains present.",
+      "clause": "half-line-transition",
+      "conclusion": "The update applies the paper’s matrix to its column of amplitudes. The right-shift block receives the preceding site and the left-shift block receives the following site.",
+      "definitions": "The stay, right-shift and left-shift blocks are the paper’s R, P and Q blocks. The Szego factor is the square root of one minus the squared modulus.",
+      "dependencies": "The transition depends on the fixed Schur parameters, real square root and the pairing of consecutive natural-number coordinates into sites.",
+      "hypotheses": "The transition uses real Verblunsky parameters from the specified Riesz product. Complex conjugation acts as the identity on these real parameters.",
+      "nonvacuity": "The unit initial amplitude at the origin gives an allowed input to the first transition. The finite local update is defined for both components of each site.",
+      "quantifiers": "The evolution uses natural site indices and two component indices at each site. Each coordinate is updated at every step.",
+      "scope_and_credit": "Section Two point One specifies the one-step orientation of the transition matrix on PDF page two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The right component at the origin is zero at time zero. The amplitudes at every strictly positive site are also zero at time zero.",
+      "clause": "initial-state",
+      "conclusion": "The specified starting vector determines the full evolution by repeated application of the single-step transition.",
+      "definitions": "Flat coordinate zero is the left component of site zero. A singleton vector gives that coordinate value one and every other coordinate zero.",
+      "dependencies": "The amplitude recursion uses the same site-component pairing and the same half-line transition checked in the preceding clause.",
+      "hypotheses": "The source fixes the left-polarized initial state supported at the origin.",
+      "nonvacuity": "At coordinate zero the initial amplitude is one, so the starting vector has total probability one.",
+      "quantifiers": "The initial vector is fixed at time zero and used recursively for every natural time parameter.",
+      "scope_and_credit": "Hanaoka and Konno specify this exact initial state in Conjecture Four point Two on PDF page twelve.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The same formula applies at the origin, where the relevant coordinates are zero and one.",
+      "clause": "site-probability",
+      "conclusion": "The function returns the probability of the single site by adding the squared absolute values of its two time-dependent components.",
+      "definitions": "The two coordinates at a site are twice its index and the next coordinate. The definition sums their real squares.",
+      "dependencies": "Site probabilities use the two entries of the recursively evolved amplitude rather than an independent probability assignment.",
+      "hypotheses": "The initial vector and the transition coefficients are real for this Riesz walk, so each real square equals the squared absolute value in the paper.",
+      "nonvacuity": "The initial state gives site probability one at the origin. At later times the law remains defined by the prescribed evolution.",
+      "quantifiers": "The site law applies at each natural time and each nonnegative integer position.",
+      "scope_and_credit": "Section Two point One gives the site law as the squared norm of the two-component amplitude on PDF page two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero the only eligible site is zero at both times. Positive blocks include their exact right endpoints and exclude their exact left endpoints.",
+      "clause": "normalized-event-probabilities",
+      "conclusion": "The two event terms mean the summed probability in the same block, each normalized using its own time.",
+      "definitions": "Membership is tested after dividing each site coordinate by the current time as a rational number. The summand is the site probability on membership.",
+      "dependencies": "The half line evolution propagates at most one site in a step, so each infinite sum has finite support. For a positive block index the paper sums from twice the index minus one through twice the index at the earlier time and from eight times the index minus seven through eight times the index at the later time.",
+      "hypotheses": "The positive time parameter ensures that both divisors in the conjecture are positive. Signed sites are excluded by the half-line domain.",
+      "nonvacuity": "Finite propagation from the origin makes the probability sum finite in effect at each time. At positive indices the event can contain lattice sites.",
+      "quantifiers": "The function sums over all nonnegative integer sites. The conjecture calls it at two positive times for each permitted block.",
+      "scope_and_credit": "The displayed equality and the probability sums directly below Conjecture Four point Two fix this interpretation on PDF page twelve.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero this gives equality of the two origin probabilities. The final block at index equal to the parameter remains covered.",
+      "clause": "all-positive-times-and-blocks",
+      "conclusion": "The target requires equality of the two event probabilities at twice and eight times the parameter, in the same order as the displayed conjecture.",
+      "definitions": "The target uses the normalized probabilities of the origin-initialized Riesz walk and the same partition evaluated at the time parameter.",
+      "dependencies": "The conclusion uses the prescribed Riesz evolution, normalized site probabilities and partition. Its definitions correspond to those of the fixed upstream claim.",
+      "hypotheses": "The only quantified restrictions are positive time parameter and an index within the stated partition. The particular walk and initial state are built into the definitions.",
+      "nonvacuity": "Time parameter one permits both the singleton origin and the first positive block. The statement applies to every larger parameter as well.",
+      "quantifiers": "Every natural time parameter at least one is quantified. Every natural index at most that parameter is quantified, which gives the stated integer range.",
+      "scope_and_credit": "Hanaoka and Konno posed the conjecture. The fixed Trureturing theorem proves this full finite-time equality, including the origin block.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The singleton contains zero. The interval at index one excludes zero, and the last block includes the endpoint one.",
+      "clause": "zh-partition",
+      "conclusion": "The partition used at the two times is identical. For positive indices its consecutive endpoints are the index minus one and the index, both divided by the denominator.",
+      "definitions": "The zero index is a singleton. The other indices have rational endpoints and use the left-open, right-closed interval constructor.",
+      "dependencies": "The rational interval constructor preserves membership of the exact rational normalized lattice positions in the real intervals of the paper.",
+      "hypotheses": "The quantified statement supplies positivity of the denominator and bounds the natural block index by the same denominator.",
+      "nonvacuity": "At partition denominator one the blocks are the origin singleton and the interval from just above zero through one.",
+      "quantifiers": "The paper defines this family for each positive partition denominator. The target uses it at every positive time parameter and every index up to that parameter.",
+      "scope_and_credit": "The Chinese manuscript restates the corresponding clause in Hanaoka and Konno’s Conjecture Four point Two on PDF page twelve.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero this gives equality of the two origin probabilities. The final block at index equal to the parameter remains covered.",
+      "clause": "zh-all-positive-times-and-blocks",
+      "conclusion": "The target requires equality of the two event probabilities at twice and eight times the parameter, in the same order as the displayed conjecture.",
+      "definitions": "The target uses the normalized probabilities of the origin-initialized Riesz walk and the same partition evaluated at the time parameter.",
+      "dependencies": "The conclusion uses the prescribed Riesz evolution, normalized site probabilities and partition. Its definitions correspond to those of the fixed upstream claim.",
+      "hypotheses": "The only quantified restrictions are positive time parameter and an index within the stated partition. The particular walk and initial state are built into the definitions.",
+      "nonvacuity": "Time parameter one permits both the singleton origin and the first positive block. The statement applies to every larger parameter as well.",
+      "quantifiers": "Every natural time parameter at least one is quantified. Every natural index at most that parameter is quantified, which gives the stated integer range.",
+      "scope_and_credit": "The Chinese statement preserves the full conjecture of Hanaoka and Konno. The walk is specified in the definitions earlier in the manuscript and in the Chinese assumptions accompanying the published statement. Trureturing supplied the later proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7121013c3223e80c6dff217762928e87db552599a9318841f9ad9b5981bfa5ac",
+  "repository": "lean4human/L4H-20261209-192633-1C71-HanaokaKonnoRieszWalkSelfSimilarity",
+  "reviewer_operation": "site-review-WxM93b_YbQGGeIGy8Y4qeWqPYYONj_uhAvuL6X6LBCk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section Four on PDF page twelve gives the partition, the fixed initial state and a probability equality for every positive time parameter. Sections Two point One and Two point Two specify the half line transition and its Riesz measure. The frozen definitions account for the entire construction and both forms of the claim. The separate origin block gives the return probability equality, and clearing the positive denominators gives the two site block and the eight site block in the original paper. Each positive block within the stated partition is included, up to the interval ending at one. The paper also writes the block sums for every positive site block index. Beyond the last block in the partition, both sides of that version vanish because the walk starts at the origin and can travel at most one site per step.",
+  "source_digest": "41570617b7d72a4a925d703b5f15a8eed470b68049f103dc4dc202a31a817897",
+  "target_id": "proposition"
+}
