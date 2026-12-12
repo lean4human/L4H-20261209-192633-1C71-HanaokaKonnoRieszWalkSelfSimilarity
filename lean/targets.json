@@ -24,6 +24,30 @@
           "value": "这条猜想刻画位置分布的精确自相似性。把偶数时刻扩大四倍后，归一化位置在同一分划的每一块中的概率都相等。"
         }
       },
+      "review": {
+        "boundary_cases": "The first positive block excludes zero and the final block includes one. The origin has its own singleton block and uses the boundary transition matrix. Both normalized observations have positive denominators.",
+        "correspondence": {
+          "conclusion": "For every positive time parameter the position at twice that parameter is divided by twice the parameter, and the position at eight times the parameter is divided by eight times the parameter. The two resulting probabilities of each block of the shared partition agree.",
+          "correspondence": "The Lean definitions use the same Laurent moments, Schur parameters and one-step matrix on real amplitudes. The rational interval membership and the natural index bounds give the events in the original conjecture.",
+          "definitions": "Sections Two point One and Two point Two determine the measure, Schur iteration, transition and site law. The conjecture defines the common partition and fixes the two-component initial state at the origin.",
+          "hypotheses": "The normalized positions refer to the specified base-four walk with unit left amplitude at the origin. The quantified time parameter is positive and the block index runs from zero through that parameter.",
+          "reviewer": "site-review-WxM93b_YbQGGeIGy8Y4qeWqPYYONj_uhAvuL6X6LBCk",
+          "scope": "The registered proposition is the complete finite-time scaling conjecture in Section Four. The neighboring distribution conjecture, the limit conjecture, the generalized walks and the arbitrary-start question have separate source coordinates.",
+          "source_statement": "The original statement is Conjecture Four point Two in Section Four on page twelve of the third arXiv version by Ryota Hanaoka and Norio Konno. The authors motivate it with numerical observations at successive quadruple times."
+        },
+        "dependencies": "The target starts from Mathlib and defines the walk and its events directly. The solution cites the fixed upstream Trureturing declaration for this same quantified proposition.",
+        "domains": "Times and lattice positions are nonnegative integers. The quantified time parameter is positive, rational positions record the exact ratios, and the calculated probability values are real.",
+        "evidence": {
+          "audit_sha256": "bc36069eda99aa29e5bc715e973e9490d071fd7b0782dc11588ac0c6c724e27b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7121013c3223e80c6dff217762928e87db552599a9318841f9ad9b5981bfa5ac"
+        },
+        "nonvacuity": "Time parameter one already yields two eligible block indices, with positive division times two and eight. The initial vector has unit norm, and finite propagation gives a well-defined site sum.",
+        "preparer": "site-publication-13a9f08525bbb6f1bd51063a765d2ab15a69d4f8",
+        "reviewer": "site-review-WxM93b_YbQGGeIGy8Y4qeWqPYYONj_uhAvuL6X6LBCk",
+        "source_sha256": "41570617b7d72a4a925d703b5f15a8eed470b68049f103dc4dc202a31a817897",
+        "target_digest": "d86c3aa2ee14ea91d99e2b8df29b98a791b84116b302747b37aa945ced73ce7a"
+      },
       "source": {
         "authors": [
           "Ryota Hanaoka",
@@ -35,7 +59,7 @@
         "revision": "13a9f08525bbb6f1bd51063a765d2ab15a69d4f8",
         "sha256": "41570617b7d72a4a925d703b5f15a8eed470b68049f103dc4dc202a31a817897"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d86c3aa2ee14ea91d99e2b8df29b98a791b84116b302747b37aa945ced73ce7a"
     }
   }
